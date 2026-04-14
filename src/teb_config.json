@@ -1,0 +1,45 @@
+{
+    "S_DIM": 800,
+    "max_action": 1.0,
+    "is_training": true,
+    "continue_training": true,
+    "max_steps_training": 60,
+    "start_timesteps": 0, 
+    "noise_decay_episode": 20,
+    "batch_size": 64,
+    "init_net_action_noise": 0.2,
+    "param_name": [
+        "max_vel_x"
+    ],
+    "param_init": [
+        1
+    ],
+    "param_range": [
+        [
+            1,
+            2.0
+        ]
+    ],
+    "param_delta_range": [
+        [
+            -100.0,
+            100.0
+        ]
+    ],
+    "weight_outdir": "/home/lwt/test_teb/src/log/",
+    "writer_outdir": "/home/lwt/test_teb/src/log/",
+    "save_frequency": 20,
+    "reward_args":{
+        "step_reward":2,
+        "collision":1,
+        "goal_distance_reward":20,
+        "stuck_punishment":1,
+        "punishment_reward":1,
+        "reward_scale":60,
+        "success_reward":200,
+        "global_path_dist_punishment":10
+    },
+    "change_time":0.2,
+    "init_param": false,
+    "PER": true
+}

@@ -1,0 +1,11 @@
+<launch>
+  <arg name="world_name" value="$(find jackal_helper)/worlds/BARN/world_250.world" />
+  <include file="$(find jackal_helper)/launch/gazebo_launch.launch">
+    <arg name="world_name" value="$(arg world_name)" />
+    
+    <arg name="gui" value="true" />
+  </include>
+  
+
+
+</launch>
